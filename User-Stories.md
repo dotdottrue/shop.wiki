@@ -6,4 +6,6 @@
 
 * Als angemeldeter Benutzer unseres Webshops kann ich meine Accountinformationen bearbeiten, um diese aktuell zu halten 
 
+* Als angemeldeter Benutzer unseres Webshops kann ich Produkte bewerten, um für andere Kunden einen Mehrwert zu schaffen
+
 * Als Webseitenadministrator unseres Webshops kann ich Produkte anlegen/löschen, um diese im Webshop zu entfernen oder zum Kauf anzubieten
