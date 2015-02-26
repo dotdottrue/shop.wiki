@@ -6,5 +6,10 @@ Als Studienleistung für Webentwicklung II haben wir uns entschieden, einen Webs
 Schwerpunkte liegen hierbei auf den grundlegenden Funktionen eines Webshops:
 * Produkte anlegen
 * Kategorien anlegen und Produkten zuordnen
+* Anmeldung und Registrierung von Kunden
+* Profilverwaltung 
+* Anlegen und Bearbeiten eines Warenkorbes
+* Zahlungsabwicklung (Vorkasse/Rechnung)
+* Bestellverwaltung
 
 
