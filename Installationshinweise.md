@@ -18,3 +18,5 @@
 * Starten des Rails Server und Testen der Applikation
 
 `rails s`
+
+[Nächste Seite](https://github.com/dotdottrue/shop/wiki/Rootpage)
