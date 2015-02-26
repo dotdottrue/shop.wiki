@@ -6,3 +6,15 @@
 * Installieren der benötigten Gem's
 
 `bundle install` 
+
+* Migrieren der Datenbank
+
+`rake db:migrate`
+
+* Füllen der Datenbank mit Testdaten
+
+`rake db:seed`
+
+* Starten des Rails Server und Testen der Applikation
+
+`rails s`
