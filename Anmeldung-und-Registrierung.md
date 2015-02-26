@@ -10,3 +10,5 @@ Bereits registrierte Benutzer können sich über diesen Bereich anmelden.
 Neue Benutzer verwenden die Registrierung, um sich beim Shop anzumelden.
 
 ![Darstellung der Registerierung](https://dl.dropboxusercontent.com/u/77263213/dotdottrue/Bildschirmfoto%202015-02-26%20um%2010.38.05.png)
+
+[Nächste Seite](https://github.com/dotdottrue/shop/wiki/Benutzerverwaltung)
