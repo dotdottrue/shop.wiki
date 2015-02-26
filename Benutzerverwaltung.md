@@ -7,3 +7,5 @@ Nach der Anmeldung kann man im Dropdownmenü den Punkt "Benutzerverwaltung" vorf
 Änderungen lassen sich jedoch nur durch Eingabe des Passworts vornehmen. 
 
 ![Ändern des Nutzerprofils](https://dl.dropboxusercontent.com/u/77263213/dotdottrue/dotDotTrue%20%2820150226%29.png)
+
+[Nächste Seite](https://github.com/dotdottrue/shop/wiki/Detailansicht-Produkt)
