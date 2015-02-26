@@ -12,4 +12,4 @@ Schwerpunkte liegen hierbei auf den grundlegenden Funktionen eines Webshops:
 * Zahlungsabwicklung (Vorkasse/Rechnung)
 * Bestellverwaltung
 
-
+[Nächste Seite](https://github.com/dotdottrue/shop/wiki/Rootpage)
