@@ -13,3 +13,5 @@ Darüber hinaus wird die Mehrwertsteuer dynamisch anhand dem produktzugeordneten
 ![](https://dl.dropboxusercontent.com/u/77263213/dotdottrue/2.png)
 
 ![](https://dl.dropboxusercontent.com/u/77263213/dotdottrue/3.png)
+
+[Nächste Seite](https://github.com/dotdottrue/shop/wiki/Bestellung)
