@@ -1,7 +1,9 @@
 # Warenkorb
 
 Wenn man auf das Symbol des Warenkorbs klickt, gelangt man zu einer Übersicht, auf welcher man die Menge seiner gewünschten Produkte ändern, sowie einzelne Produkte aus seinem Warenkorb löschen kann.
+
 Zudem lassen sich verschiedene Versandarten zu verschiedenen Konditionen auswählen.
+
 Auch lässt sich die Zahlungsmethode auswählen.
 
 ![](https://dl.dropboxusercontent.com/u/77263213/dotdottrue/1.png)
