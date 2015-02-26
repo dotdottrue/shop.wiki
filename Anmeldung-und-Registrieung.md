@@ -1,5 +1,5 @@
 
-![Auswahl Login/Registrierung](https://www.facebook.com/l.php?u=https%3A%2F%2Fdl.dropboxusercontent.com%2Fu%2F77263213%2Fdotdottrue%2FBildschirmfoto%25202015-02-26%2520um%252010.37.38.png&h=ZAQGw3LQX)
+![Auswahl Login/Registrierung](https://dl.dropboxusercontent.com/u/77263213/dotdottrue/Bildschirmfoto%202015-02-26%20um%2010.37.38.png)
 
 
 ![Darstellung der Anmeldung](https://www.facebook.com/l.php?u=https%3A%2F%2Fdl.dropboxusercontent.com%2Fu%2F77263213%2Fdotdottrue%2FBildschirmfoto%25202015-02-26%2520um%252010.37.50.png&h=iAQE7DqHt)
