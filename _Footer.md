@@ -1,1 +1,0 @@
-[Next Page](https://github.com/dotdottrue/shop/wiki/Rootpage)
