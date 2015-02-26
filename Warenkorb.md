@@ -6,6 +6,8 @@ Zudem lassen sich verschiedene Versandarten zu verschiedenen Konditionen auswäh
 
 Auch lässt sich die Zahlungsmethode auswählen.
 
+Darüber hinaus wird die Mehrwertsteuer dynamisch anhand dem produktzugeordneten Steuersatz berechnet. 
+
 ![](https://dl.dropboxusercontent.com/u/77263213/dotdottrue/1.png)
 
 ![](https://dl.dropboxusercontent.com/u/77263213/dotdottrue/2.png)
